@@ -1,12 +1,10 @@
-> **⚠️ This project moved to [https://github.com/UruBots/robbie-at-home](https://github.com/UruBots/robbie-at-home)** — active development continues there.
-
-# 🤖 Base@Home (base_athome)
+# Base@Home (base_athome)
 
 Repositorio oficial y stack de software completo para la plataforma móvil diferencial **Base@Home**, basada en hoverboard hackeado con firmware STM32, LiDAR Hokuyo Ethernet (UST-05LX) y ROS 2 Jazzy.
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 - [Arquitectura del Sistema](#-arquitectura-del-sistema)
 - [Estructura del Repositorio](#-estructura-del-repositorio)
 - [Especificaciones y Calibración](#-especificaciones-y-calibración)
@@ -17,7 +15,7 @@ Repositorio oficial y stack de software completo para la plataforma móvil difer
 
 ---
 
-## 📐 Arquitectura del Sistema
+## Arquitectura del Sistema
 
 El robot utiliza una arquitectura diferencial con ROS 2 Jazzy:
 
@@ -50,7 +48,7 @@ El robot utiliza una arquitectura diferencial con ROS 2 Jazzy:
 
 ---
 
-## 📁 Estructura del Repositorio
+## Estructura del Repositorio
 
 ```
 base_athome_ws/
@@ -72,7 +70,7 @@ base_athome_ws/
 
 ---
 
-## ⚙️ Especificaciones y Calibración
+## Especificaciones y Calibración
 
 ### Dimensiones y Odometría Calibrada
 - **Ancho de vía (Track Width):** `0.5620 m`
@@ -90,7 +88,7 @@ base_athome_ws/
 
 ---
 
-## 🚀 Instalación y Compilación
+## Instalación y Compilación
 
 1. Clonar el repositorio en el espacio de trabajo:
 ```bash
@@ -112,7 +110,7 @@ source install/setup.bash
 
 ---
 
-## 🎮 Comandos y Alias de Ejecución
+## Comandos y Alias de Ejecución
 
 Para facilitar el control diario, se encuentran configurados los siguientes comandos en la terminal:
 
@@ -141,7 +139,7 @@ ros2 launch base_athome_navigation nav2_bringup.launch.py map:=/ruta/al/mapa.yam
 
 ---
 
-## ⚡ Firmware del Hoverboard
+## Firmware del Hoverboard
 
 La carpeta `firmware/` contiene las herramientas para la placa controladora STM32 del hoverboard:
 - Protocolo serie bidireccional a 115200 baudios.
@@ -156,7 +154,7 @@ cd ~/base_athome_ws/firmware/scripts
 
 ---
 
-## 🔌 Hardware y Conectividad
+## Hardware y Conectividad
 
 - **Placa Controladora:** Hoverboard Split Board / Main Board (STM32F103RCT6).
 - **Convertidor USB a Serial:** FTDI / CP2102 conectado a `/dev/ttyUSB0` (USART3: TX/RX).
