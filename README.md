@@ -1,3 +1,5 @@
+> **⚠️ This project moved to [https://github.com/UruBots/robbie-at-home](https://github.com/UruBots/robbie-at-home)** — active development continues there.
+
 # 🤖 Base@Home (base_athome)
 
 Repositorio oficial y stack de software completo para la plataforma móvil diferencial **Base@Home**, basada en hoverboard hackeado con firmware STM32, LiDAR Hokuyo Ethernet (UST-05LX) y ROS 2 Jazzy.
